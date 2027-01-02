@@ -12,6 +12,12 @@ All notable changes to this project are documented here. The format is based on
 - Update dependencies with `go get -u ./...`, including `golang.org/x/net` v0.59.0 -> v0.60.0 and `licenses-exporter-core` v1.1.2 -> v1.1.3.
 - Pin `golangci-lint` v2.13.2 -> v2.14.0, which can type-check against the Go 1.27.2 standard library.
 
+### Changed
+
+- Go modules refreshed (indirect dependencies only).
+- README: drop the outdated `v0.1.0` label from the field mapping note, document `--web.listen-address`, and correct
+  what `make tools` installs and what `make ci` runs.
+
 ## [0.3.4] - 2026-10-03
 
 ### Changed

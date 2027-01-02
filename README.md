@@ -16,7 +16,7 @@ OTLP metric push, fed from a single shared snapshot.
 > Backup & Replication server (`:9419`) has **no** license REST endpoint — Enterprise
 > Manager must be installed and reachable for this exporter to work.
 
-> **v0.1.0** — license field mapping pending verification against a live Enterprise
+> License field mapping pending verification against a live Enterprise
 > Manager. The EM `/api/licensing` JSON field mapping is isolated in
 > `internal/veeam/model.go`; the parser is tolerant (absent-not-zero), so an unexpected
 > field yields an absent sample rather than a wrong one — but treat the mapping as
@@ -58,7 +58,8 @@ make cli
 
 Useful flags: `--once --debug` runs a single collection cycle and dumps every collected
 sample (sorted, exposition style) instead of serving; `--trace` logs repo-owned API response
-bodies for live payload validation.
+bodies for live payload validation. `--web.listen-address` changes the listen address (default
+`:9107`).
 
 ## Configuration
 
@@ -101,8 +102,8 @@ Brings up the exporter (`:9107`), Prometheus, and Grafana, auto-provisioned. See
 ## Development
 
 ```bash
-make tools   # install golangci-lint, cyclonedx-gomod, govulncheck (pinned)
-make ci      # gofmt check + vet + lint + race tests + govulncheck + build (the CI gate)
+make tools   # install golangci-lint, govulncheck, goreleaser, cyclonedx-gomod
+make ci      # lint (includes go vet) + race tests + build + govulncheck (the CI gate)
 ```
 
 ## License
