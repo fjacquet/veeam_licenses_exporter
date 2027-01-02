@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.3.8] - 2027-01-02
+
+### Changed
+
+- Go modules refreshed, with `licenses-exporter-core` v1.1.5.
+- README: drop the outdated `v0.1.0` label from the field mapping note, document `--web.listen-address`, and correct
+  what `make tools` installs and what `make ci` runs.
+
+## [0.3.7] - 2026-12-25
+
 ### Security
 
 - Move Go toolchain to 1.27.2 to fix the standard-library vulnerabilities GO-2026-6603, GO-2026-6605, GO-2026-6607, GO-2026-6608, GO-2026-6610, GO-2026-6611, GO-2026-6613 and GO-2026-6617 (`net/http`, `net/http/internal/http2`, `crypto/tls`, `mime/multipart`).
