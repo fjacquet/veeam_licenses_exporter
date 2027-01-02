@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.3.8] - 2027-01-02
+
 ### Changed
 
 - Go modules refreshed, with `licenses-exporter-core` v1.1.5.
